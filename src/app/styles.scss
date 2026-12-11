@@ -358,6 +358,13 @@ footer {
     p {
       margin: 0.5em 0; // Reduced margins
     }
+
+    .funding-note {
+      font-size: 0.7em;
+      line-height: 1.4;
+      max-width: 40em;
+      opacity: 0.8;
+    }
   }
 
   .contact-button {

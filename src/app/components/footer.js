@@ -29,6 +29,13 @@ export default function Footer() {
           height={225} // Reduced from 300 (maintaining aspect ratio)
           layout="intrinsic"
         />
+        <p className="funding-note">
+          Financiado parcialmente pelo Ministério Federal dos Negócios
+          Estrangeiros da Alemanha (AA). O editor é o único responsável por
+          esta publicação. As posições expressas neste documento não refletem
+          as opiniões do financiador. A publicação não pode ser utilizada para
+          fins eleitorais.
+        </p>
       </div>
     </footer>
   );
